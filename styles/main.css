@@ -1,0 +1,119 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  color: white; 
+}
+
+.main-page{
+  position: fixed;
+  top: 125px;
+  bottom: 90px;
+  left: 125px;
+  right: 125px;
+  display: flex;
+  justify-content: center;
+}
+
+.todo-paper{
+  max-width: 1000px;
+  height: 550px;
+  flex-grow: 1;
+  border: 7px solid darkred;
+  background-color: rgba(139, 0, 0, 0.5);
+  border-radius: 5px;
+
+}
+
+.todo-paper-header{
+  flex: 1;
+  height: 125px;
+  border-bottom: 7px solid darkred;
+
+  position: relative;
+}
+
+.todo-image{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 220px;
+}
+
+.todo-add{
+  padding: 10px;
+  display: grid;
+  grid-template-columns:2fr 2fr 1fr;
+  
+  grid-column-gap: 10px;
+  flex-direction: row;
+  border-bottom: 7px solid darkred;
+
+}
+
+.add-button{
+  background-color: green;
+  border:none;
+  color: white;
+  padding: 15px 25px;
+
+  cursor: pointer;
+}
+
+.add-todo-name,
+.add-todo-time{
+  background-color: transparent;
+  border:5px solid darkred;
+  border-radius: 5px;
+  padding: 10px 5px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.add-todo-name::placeholder{
+  color: white;
+}
+
+.add-todo-time::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}
+
+.todo-grid{
+  padding: 10px;
+  height:340px;
+  overflow-y: auto; 
+}
+
+.todo-grid::-webkit-scrollbar {
+  display: none;
+}
+
+.todo-item{
+  display: grid;
+  grid-template-columns:2fr 2fr 1fr 1fr;
+  align-items: center;
+  margin-bottom: 10px;
+  
+}
+
+.remove-button{
+  background-color: darkred;
+  border:none;
+  color: white;
+  padding: 15px 25px;
+  margin-left: 5px;
+
+  cursor: pointer;
+
+}
+
+.finish-button{
+  background-color: darkblue;
+  border:none;
+  color: white;
+  padding: 15px 25px;
+  margin-right: 5px;
+
+  cursor: pointer;
+
+}
